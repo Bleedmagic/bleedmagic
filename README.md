@@ -119,7 +119,7 @@
   <a href="https://github.com/Bleedmagic">
     <img
       alt="typograssy"
-      src="https://typograssy.deno.dev/api?text=Hakuna%20Matata,%20&l0=fbf1c7&l1=d79921&l2=689d6a&l3=458588&l4=cc241d&frame=d65d0e&bg=fbf1c7&speed=100&comment=It's%20our%20problem-free%20philosophy!" />
+      src="https://typograssy.kawarimidoll.deno.net/api?text=Hakuna%20Matata,%20&l0=fbf1c7&l1=d79921&l2=689d6a&l3=458588&l4=cc241d&frame=d65d0e&bg=fbf1c7&speed=100&comment=It's%20our%20problem-free%20philosophy!" />
   </a>
 </div>
 
