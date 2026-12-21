@@ -314,7 +314,12 @@ def stars_counter(data):
     Count total stars in repositories owned by me
     """
     total_stars = 0
-    for node in data: total_stars += node['node']['stargazers']['totalCount']
+    for edge in data or []:
+        repository = (edge or {}).get('node') or {}
+        stargazers = repository.get('stargazers') or {}
+        total_count = stargazers.get('totalCount')
+        if isinstance(total_count, int):
+            total_stars += total_count
     return total_stars
 
 
